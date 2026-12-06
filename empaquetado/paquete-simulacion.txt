@@ -1,0 +1,11 @@
+Como parte de la propuesta se contempla generar el archivo `GastosApp.aab` mediante Android Studio.
+En caso de que no se cuente con el proyecto móvil compilado, se utilizará un archivo de simulación llamado `paquete-simulacion.txt`, que contendrá la siguiente información:
+Nombre de la aplicación: GastosApp.
+Sistema operativo: Android.
+Formato de distribución propuesto: Android App Bundle.
+Extensión del paquete final: .aab.
+Herramienta de empaquetado: Android Studio.
+Sistema de compilación: Gradle.
+Plataforma de distribución: Google Play Store.
+Canal de publicación: Pruebas internas y posteriormente producción.
+Estado: Propuesta técnica de empaquetado y despliegue. No representa un paquete instalable.
